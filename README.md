@@ -10,10 +10,10 @@ every number below comes from the API at run time.
 <!-- STATS:START -->
 | Metric | Count |
 | --- | --- |
-| Merged pull requests | 4 |
+| Merged pull requests | 6 |
 | Followers | 3 |
 | Following | 10 |
-| Public repositories | 20 |
+| Public repositories | 21 |
 | Total stars across public repos | 0 |
 
 _Live data from the GitHub API, last updated 2026-12-11 (UTC)._
