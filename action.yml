@@ -1,0 +1,29 @@
+name: 'Profile Stats Action'
+description: 'Counts merged pull requests, followers and total stars for a GitHub user via the GitHub API and writes the live numbers into the README.'
+inputs:
+  github-token:
+    description: 'GitHub token used for the API calls. Pass ${{ secrets.GITHUB_TOKEN }} from the workflow.'
+    required: false
+    default: ''
+  username:
+    description: 'GitHub username to report on.'
+    required: false
+    default: 'MASHHOOD2019'
+  readme-path:
+    description: 'Path to the README file to update, relative to the repo root.'
+    required: false
+    default: 'README.md'
+runs:
+  using: 'composite'
+  steps:
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Update stats in README
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.github-token }}
+        USERNAME: ${{ inputs.username }}
+        README_PATH: ${{ inputs.readme-path }}
+      run: python "${{ github.action_path }}/update_stats.py"
