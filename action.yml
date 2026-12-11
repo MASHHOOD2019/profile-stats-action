@@ -2,7 +2,7 @@ name: 'Profile Stats Action'
 description: 'Counts merged pull requests, followers and total stars for a GitHub user via the GitHub API and writes the live numbers into the README.'
 inputs:
   github-token:
-    description: 'GitHub token used for the API calls. Pass ${{ secrets.GITHUB_TOKEN }} from the workflow.'
+    description: 'GitHub token used for the API calls. Pass the built-in GITHUB_TOKEN from the workflow.'
     required: false
     default: ''
   username:
