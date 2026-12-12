@@ -10,13 +10,13 @@ every number below comes from the API at run time.
 <!-- STATS:START -->
 | Metric | Count |
 | --- | --- |
-| Merged pull requests | 6 |
-| Followers | 3 |
-| Following | 10 |
-| Public repositories | 21 |
+| Merged pull requests | 11 |
+| Followers | 5 |
+| Following | 12 |
+| Public repositories | 22 |
 | Total stars across public repos | 0 |
 
-_Live data from the GitHub API, last updated 2026-12-11 (UTC)._
+_Live data from the GitHub API, last updated 2026-12-12 (UTC)._
 <!-- STATS:END -->
 
 ## How it works
